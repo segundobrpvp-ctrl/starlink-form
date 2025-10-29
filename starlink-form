@@ -1,0 +1,6 @@
+starlink-form/
+├── public/
+│   └── index.html       ← seu site com o formulário
+├── server.js            ← servidor Node.js
+├── package.json         ← gerado automaticamente
+
